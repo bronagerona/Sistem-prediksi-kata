@@ -1,0 +1,83 @@
+{
+  "versi_skema": 1,
+  "bahasa": "id",
+  "keterangan": "Kamus awal untuk eksperimen asosiasi lambang. Hubungan yang belum disepakati dibiarkan kosong.",
+  "lemma": [
+    {
+      "lemma": "kabar",
+      "pos": "nomina",
+      "makna": "Berita atau informasi tentang keadaan seseorang atau sesuatu.",
+      "lambang_utama": 1,
+      "lambang_berkaitan": [4, 7, 5, 2, 3]
+    },
+    {
+      "lemma": "sehat",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan baik secara jasmani atau rohani.",
+      "lambang_utama": 4,
+      "lambang_berkaitan": []
+    },
+    {
+      "lemma": "sakit",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan tidak sehat atau mengalami gangguan tubuh.",
+      "lambang_utama": 7,
+      "lambang_berkaitan": []
+    },
+    {
+      "lemma": "fungsi",
+      "pos": "nomina",
+      "makna": "Kegunaan atau tugas suatu hal.",
+      "lambang_utama": 5,
+      "lambang_berkaitan": [],
+      "bentuk_turunan": [
+        {
+          "bentuk": "berfungsi",
+          "pos": "verba"
+        }
+      ]
+    },
+    {
+      "lemma": "baik",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan yang memuaskan atau sesuai harapan.",
+      "lambang_utama": 2,
+      "lambang_berkaitan": []
+    },
+    {
+      "lemma": "buruk",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan tidak memuaskan atau tidak sesuai harapan.",
+      "lambang_utama": 3,
+      "lambang_berkaitan": []
+    },
+    {
+      "lemma": "keadaan",
+      "pos": "nomina",
+      "makna": "Situasi atau kondisi yang sedang dialami seseorang atau sesuatu.",
+      "lambang_utama": 6,
+      "lambang_berkaitan": []
+    },
+    {
+      "lemma": "aktif",
+      "pos": "adjektiva",
+      "makna": "Sedang bekerja, bergerak, atau melakukan kegiatan.",
+      "lambang_utama": 8,
+      "lambang_berkaitan": []
+    },
+    {
+      "lemma": "normal",
+      "pos": "adjektiva",
+      "makna": "Sesuai dengan keadaan atau ukuran yang lazim.",
+      "lambang_utama": 9,
+      "lambang_berkaitan": []
+    },
+    {
+      "lemma": "gangguan",
+      "pos": "nomina",
+      "makna": "Hal yang menghambat atau mengacaukan keadaan maupun fungsi sesuatu.",
+      "lambang_utama": 10,
+      "lambang_berkaitan": []
+    }
+  ]
+}
