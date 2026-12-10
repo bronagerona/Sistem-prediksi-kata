@@ -1,33 +1,120 @@
 {
-  "versi_skema": 1,
+  "versi_skema": 2,
   "bahasa": "id",
-  "keterangan": "Kamus awal untuk eksperimen asosiasi lambang. Hubungan yang belum disepakati dibiarkan kosong.",
-  "lemma": [
+  "keterangan": "Kamus asosiasi berbasis lambang global. Setiap kata memiliki satu lambang utama unik; relasi merujuk ke lambang kata lain. Pengembangan hubungan dilakukan bertahap dan perlu ditinjau.",
+  "konsep": [
     {
-      "lemma": "kabar",
-      "pos": "nomina",
-      "makna": "Berita atau informasi tentang keadaan seseorang atau sesuatu.",
       "lambang_utama": 1,
-      "lambang_berkaitan": [4, 7, 5, 2, 3]
-    },
-    {
-      "lemma": "sehat",
-      "pos": "adjektiva",
-      "makna": "Berada dalam keadaan baik secara jasmani atau rohani.",
-      "lambang_utama": 4,
-      "lambang_berkaitan": []
-    },
-    {
-      "lemma": "sakit",
-      "pos": "adjektiva",
-      "makna": "Berada dalam keadaan tidak sehat atau mengalami gangguan tubuh.",
-      "lambang_utama": 7,
-      "lambang_berkaitan": []
-    },
-    {
-      "lemma": "fungsi",
+      "kata": "kabar",
       "pos": "nomina",
-      "makna": "Kegunaan atau tugas suatu hal.",
+      "makna": "Berita atau informasi tentang keadaan seseorang atau sesuatu."
+    },
+    {
+      "lambang_utama": 4,
+      "kata": "sehat",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan baik secara jasmani atau rohani."
+    },
+    {
+      "lambang_utama": 7,
+      "kata": "sakit",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan tidak sehat atau mengalami gangguan tubuh."
+    },
+    {
+      "lambang_utama": 5,
+      "kata": "fungsi",
+      "pos": "nomina",
+      "makna": "Kegunaan atau tugas suatu hal."
+    },
+    {
+      "lambang_utama": 2,
+      "kata": "baik",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan yang memuaskan atau sesuai harapan."
+    },
+    {
+      "lambang_utama": 3,
+      "kata": "buruk",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan tidak memuaskan atau tidak sesuai harapan."
+    },
+    {
+      "lambang_utama": 6,
+      "kata": "keadaan",
+      "pos": "nomina",
+      "makna": "Situasi atau kondisi yang sedang dialami seseorang atau sesuatu."
+    },
+    {
+      "lambang_utama": 8,
+      "kata": "aktif",
+      "pos": "adjektiva",
+      "makna": "Sedang bekerja, bergerak, atau melakukan kegiatan."
+    },
+    {
+      "lambang_utama": 9,
+      "kata": "normal",
+      "pos": "adjektiva",
+      "makna": "Sesuai dengan keadaan atau ukuran yang lazim."
+    },
+    {
+      "lambang_utama": 10,
+      "kata": "gangguan",
+      "pos": "nomina",
+      "makna": "Hal yang menghambat atau mengacaukan keadaan maupun fungsi sesuatu."
+    },
+    {
+      "lambang_utama": 11,
+      "kata": "fisik",
+      "pos": "adjektiva",
+      "makna": "Berkaitan dengan tubuh atau jasmani."
+    },
+    {
+      "lambang_utama": 12,
+      "kata": "bugar",
+      "pos": "adjektiva",
+      "makna": "Sehat dan kuat sehingga terasa segar serta berenergi."
+    },
+    {
+      "lambang_utama": 13,
+      "kata": "segar",
+      "pos": "adjektiva",
+      "makna": "Terasa sehat, nyaman, dan tidak lelah."
+    },
+    {
+      "lambang_utama": 14,
+      "kata": "sembuh",
+      "pos": "verba",
+      "makna": "Kembali sehat setelah mengalami sakit."
+    }
+  ],
+  "lemma_inti": [
+    {
+      "kata": "kabar",
+      "lambang_utama": 1,
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
+    },
+    {
+      "kata": "sehat",
+      "lambang_utama": 4,
+      "lambang_berkaitan": [
+        6,
+        11,
+        12,
+        13,
+        14
+      ],
+      "bentuk_turunan": []
+    },
+    {
+      "kata": "sakit",
+      "lambang_utama": 7,
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
+    },
+    {
+      "kata": "fungsi",
       "lambang_utama": 5,
       "lambang_berkaitan": [],
       "bentuk_turunan": [
@@ -38,46 +125,40 @@
       ]
     },
     {
-      "lemma": "baik",
-      "pos": "adjektiva",
-      "makna": "Berada dalam keadaan yang memuaskan atau sesuai harapan.",
+      "kata": "baik",
       "lambang_utama": 2,
-      "lambang_berkaitan": []
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
     },
     {
-      "lemma": "buruk",
-      "pos": "adjektiva",
-      "makna": "Berada dalam keadaan tidak memuaskan atau tidak sesuai harapan.",
+      "kata": "buruk",
       "lambang_utama": 3,
-      "lambang_berkaitan": []
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
     },
     {
-      "lemma": "keadaan",
-      "pos": "nomina",
-      "makna": "Situasi atau kondisi yang sedang dialami seseorang atau sesuatu.",
+      "kata": "keadaan",
       "lambang_utama": 6,
-      "lambang_berkaitan": []
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
     },
     {
-      "lemma": "aktif",
-      "pos": "adjektiva",
-      "makna": "Sedang bekerja, bergerak, atau melakukan kegiatan.",
+      "kata": "aktif",
       "lambang_utama": 8,
-      "lambang_berkaitan": []
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
     },
     {
-      "lemma": "normal",
-      "pos": "adjektiva",
-      "makna": "Sesuai dengan keadaan atau ukuran yang lazim.",
+      "kata": "normal",
       "lambang_utama": 9,
-      "lambang_berkaitan": []
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
     },
     {
-      "lemma": "gangguan",
-      "pos": "nomina",
-      "makna": "Hal yang menghambat atau mengacaukan keadaan maupun fungsi sesuatu.",
+      "kata": "gangguan",
       "lambang_utama": 10,
-      "lambang_berkaitan": []
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
     }
   ]
 }
