@@ -1002,3 +1002,11 @@ joni
 jagoan
 parser
 kabar
+keberadaan
+eksis
+tersedia
+wujud
+terdapat
+berada
+eksistensi
+ketiadaan
