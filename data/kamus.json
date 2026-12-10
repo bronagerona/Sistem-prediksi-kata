@@ -1,121 +1,37 @@
 {
-  "versi_skema": 2,
+  "versi_skema": 3,
   "bahasa": "id",
-  "keterangan": "Kamus asosiasi berbasis lambang global. Setiap kata memiliki satu lambang utama unik; relasi merujuk ke lambang kata lain. Pengembangan hubungan dilakukan bertahap dan perlu ditinjau.",
+  "keterangan": "Kamus asosiasi berbasis lambang global. Setiap kata dicatat tepat satu kali dalam daftar konsep. Relasi merujuk ke lambang_utama kata lain.",
   "konsep": [
     {
       "lambang_utama": 1,
       "kata": "kabar",
       "pos": "nomina",
-      "makna": "Berita atau informasi tentang keadaan seseorang atau sesuatu."
+      "makna": "Berita atau informasi tentang keadaan seseorang atau sesuatu.",
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
     },
     {
       "lambang_utama": 4,
       "kata": "sehat",
       "pos": "adjektiva",
-      "makna": "Berada dalam keadaan baik secara jasmani atau rohani."
+      "makna": "Berada dalam keadaan baik secara jasmani atau rohani.",
+      "lambang_berkaitan": [6, 11, 12, 13, 14],
+      "bentuk_turunan": []
     },
     {
       "lambang_utama": 7,
       "kata": "sakit",
       "pos": "adjektiva",
-      "makna": "Berada dalam keadaan tidak sehat atau mengalami gangguan tubuh."
+      "makna": "Berada dalam keadaan tidak sehat atau mengalami gangguan tubuh.",
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
     },
     {
       "lambang_utama": 5,
       "kata": "fungsi",
       "pos": "nomina",
-      "makna": "Kegunaan atau tugas suatu hal."
-    },
-    {
-      "lambang_utama": 2,
-      "kata": "baik",
-      "pos": "adjektiva",
-      "makna": "Berada dalam keadaan yang memuaskan atau sesuai harapan."
-    },
-    {
-      "lambang_utama": 3,
-      "kata": "buruk",
-      "pos": "adjektiva",
-      "makna": "Berada dalam keadaan tidak memuaskan atau tidak sesuai harapan."
-    },
-    {
-      "lambang_utama": 6,
-      "kata": "keadaan",
-      "pos": "nomina",
-      "makna": "Situasi atau kondisi yang sedang dialami seseorang atau sesuatu."
-    },
-    {
-      "lambang_utama": 8,
-      "kata": "aktif",
-      "pos": "adjektiva",
-      "makna": "Sedang bekerja, bergerak, atau melakukan kegiatan."
-    },
-    {
-      "lambang_utama": 9,
-      "kata": "normal",
-      "pos": "adjektiva",
-      "makna": "Sesuai dengan keadaan atau ukuran yang lazim."
-    },
-    {
-      "lambang_utama": 10,
-      "kata": "gangguan",
-      "pos": "nomina",
-      "makna": "Hal yang menghambat atau mengacaukan keadaan maupun fungsi sesuatu."
-    },
-    {
-      "lambang_utama": 11,
-      "kata": "fisik",
-      "pos": "adjektiva",
-      "makna": "Berkaitan dengan tubuh atau jasmani."
-    },
-    {
-      "lambang_utama": 12,
-      "kata": "bugar",
-      "pos": "adjektiva",
-      "makna": "Sehat dan kuat sehingga terasa segar serta berenergi."
-    },
-    {
-      "lambang_utama": 13,
-      "kata": "segar",
-      "pos": "adjektiva",
-      "makna": "Terasa sehat, nyaman, dan tidak lelah."
-    },
-    {
-      "lambang_utama": 14,
-      "kata": "sembuh",
-      "pos": "verba",
-      "makna": "Kembali sehat setelah mengalami sakit."
-    }
-  ],
-  "lemma_inti": [
-    {
-      "kata": "kabar",
-      "lambang_utama": 1,
-      "lambang_berkaitan": [],
-      "bentuk_turunan": []
-    },
-    {
-      "kata": "sehat",
-      "lambang_utama": 4,
-      "lambang_berkaitan": [
-        6,
-        11,
-        12,
-        13,
-        14
-      ],
-      "bentuk_turunan": []
-    },
-    {
-      "kata": "sakit",
-      "lambang_utama": 7,
-      "lambang_berkaitan": [],
-      "bentuk_turunan": []
-    },
-    {
-      "kata": "fungsi",
-      "lambang_utama": 5,
+      "makna": "Kegunaan atau tugas suatu hal.",
       "lambang_berkaitan": [],
       "bentuk_turunan": [
         {
@@ -125,38 +41,82 @@
       ]
     },
     {
-      "kata": "baik",
       "lambang_utama": 2,
+      "kata": "baik",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan yang memuaskan atau sesuai harapan.",
       "lambang_berkaitan": [],
       "bentuk_turunan": []
     },
     {
-      "kata": "buruk",
       "lambang_utama": 3,
+      "kata": "buruk",
+      "pos": "adjektiva",
+      "makna": "Berada dalam keadaan tidak memuaskan atau tidak sesuai harapan.",
       "lambang_berkaitan": [],
       "bentuk_turunan": []
     },
     {
-      "kata": "keadaan",
       "lambang_utama": 6,
+      "kata": "keadaan",
+      "pos": "nomina",
+      "makna": "Situasi atau kondisi yang sedang dialami seseorang atau sesuatu.",
       "lambang_berkaitan": [],
       "bentuk_turunan": []
     },
     {
-      "kata": "aktif",
       "lambang_utama": 8,
+      "kata": "aktif",
+      "pos": "adjektiva",
+      "makna": "Sedang bekerja, bergerak, atau melakukan kegiatan.",
       "lambang_berkaitan": [],
       "bentuk_turunan": []
     },
     {
-      "kata": "normal",
       "lambang_utama": 9,
+      "kata": "normal",
+      "pos": "adjektiva",
+      "makna": "Sesuai dengan keadaan atau ukuran yang lazim.",
       "lambang_berkaitan": [],
       "bentuk_turunan": []
     },
     {
-      "kata": "gangguan",
       "lambang_utama": 10,
+      "kata": "gangguan",
+      "pos": "nomina",
+      "makna": "Hal yang menghambat atau mengacaukan keadaan maupun fungsi sesuatu.",
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
+    },
+    {
+      "lambang_utama": 11,
+      "kata": "fisik",
+      "pos": "adjektiva",
+      "makna": "Berkaitan dengan tubuh atau jasmani.",
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
+    },
+    {
+      "lambang_utama": 12,
+      "kata": "bugar",
+      "pos": "adjektiva",
+      "makna": "Sehat dan kuat sehingga terasa segar serta berenergi.",
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
+    },
+    {
+      "lambang_utama": 13,
+      "kata": "segar",
+      "pos": "adjektiva",
+      "makna": "Terasa sehat, nyaman, dan tidak lelah.",
+      "lambang_berkaitan": [],
+      "bentuk_turunan": []
+    },
+    {
+      "lambang_utama": 14,
+      "kata": "sembuh",
+      "pos": "verba",
+      "makna": "Kembali sehat setelah mengalami sakit.",
       "lambang_berkaitan": [],
       "bentuk_turunan": []
     }
